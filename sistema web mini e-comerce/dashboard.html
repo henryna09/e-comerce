@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpDesk Escolar - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <div class="logo-icon">H</div>
+                <div class="logo-text">
+                    <span>HelpDesk Escolar</span>
+                    <span>Painel do sistema</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="active">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+                    </svg>
+                    Painel de acompanhamento
+                </a>
+                <a href="abertura-chamado.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 13h6m-3-3v6m5 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                    </svg>
+                    Abrir chamado
+                </a>
+                <a href="cadatro-usuarios.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z" />
+                    </svg>
+                    Cadastro de usuários
+                </a>
+                <a href="index.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+                    </svg>
+                    Sair / Login
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div>
+                    <h1>Painel de acompanhamento</h1>
+                    <p class="subtitle">RF04 - Visão geral com chamados abertos, pendentes e concluídos.</p>
+                </div>
+                <div class="user-info">
+                    <div class="user-avatar" id="userAvatar">U</div>
+                    <div class="user-details">
+                        <span class="user-name" id="userName">Usuário</span>
+                        <span class="user-role" id="userRole">Visitante</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Stats -->
+            <div class="stats-grid">
+                <div class="stat-card open">
+                    <span class="stat-label">Chamados abertos</span>
+                    <span class="stat-value">18</span>
+                </div>
+                <div class="stat-card pending">
+                    <span class="stat-label">Chamados pendentes</span>
+                    <span class="stat-value">07</span>
+                </div>
+                <div class="stat-card done">
+                    <span class="stat-label">Chamados concluídos</span>
+                    <span class="stat-value">31</span>
+                </div>
+            </div>
+
+            <!-- Content -->
+            <div class="content-grid">
+                <!-- Tabela -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2>Últimos chamados</h2>
+                        <a href="abertura-chamado.html" class="btn-new">Novo chamado</a>
+                    </div>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Solicitação</th>
+                                    <th>Setor</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#1021</td>
+                                    <td>Acesso à plataforma</td>
+                                    <td>Suporte Técnico</td>
+                                    <td><span class="status-badge open">Aberto</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#1018</td>
+                                    <td>Declaração escolar</td>
+                                    <td>Secretaria</td>
+                                    <td><span class="status-badge pending">Pendente</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#1012</td>
+                                    <td>Troca de sala</td>
+                                    <td>Coordenação</td>
+                                    <td><span class="status-badge done">Concluído</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#1009</td>
+                                    <td>Dúvida sobre atividade</td>
+                                    <td>Coordenação</td>
+                                    <td><span class="status-badge open">Aberto</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Resumo -->
+                <div class="card">
+                    <h2>Resumo do dia</h2>
+                    <div class="summary-list">
+                        <div class="summary-item">
+                            <div class="summary-bar blue"></div>
+                            <div class="summary-content">
+                                <span class="summary-title">5 novos chamados registrados</span>
+                                <span class="summary-desc">Demandas acadêmicas e tecnológicas entraram nesta manhã.</span>
+                            </div>
+                        </div>
+                        <div class="summary-item">
+                            <div class="summary-bar orange"></div>
+                            <div class="summary-content">
+                                <span class="summary-title">3 chamados aguardando resposta</span>
+                                <span class="summary-desc">Solicitações dependem de análise dos setores responsáveis.</span>
+                            </div>
+                        </div>
+                        <div class="summary-item">
+                            <div class="summary-bar green"></div>
+                            <div class="summary-content">
+                                <span class="summary-title">8 atendimentos finalizados</span>
+                                <span class="summary-desc">Chamados foram concluídos e atualizados no sistema.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Carrega dados do usuário ao abrir a página
+        document.addEventListener('DOMContentLoaded', function() {
+            loadUserData();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpDesk Escolar - Cadastro de Usuários</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <div class="logo-icon">H</div>
+                <div class="logo-text">
+                    <span>HelpDesk Escolar</span>
+                    <span>Painel do sistema</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+                    </svg>
+                    Painel de acompanhamento
+                </a>
+                <a href="abertura-chamado.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 13h6m-3-3v6m5 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                    </svg>
+                    Abrir chamado
+                </a>
+                <a href="cadatro-usuarios.html" class="active">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z" />
+                    </svg>
+                    Cadastro de usuários
+                </a>
+                <a href="index.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+                    </svg>
+                    Sair / Login
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="form-container">
+                <div class="form-card">
+                    <!-- Header -->
+                    <div class="form-header">
+                        <div class="form-icon">H</div>
+                        <div>
+                            <h1>Cadastro de Usuários</h1>
+                            <p class="subtitle">RF01 - Perfis diferentes de acesso</p>
+                        </div>
+                    </div>
+
+                    <p class="form-description">
+                        Exemplo de tela para cadastro de usuários com perfis como aluno, professor, coordenação, secretaria e suporte técnico.
+                    </p>
+
+                    <!-- Formulário -->
+                    <form id="cadastroForm">
+                        <div class="form-grid">
+                            <div class="form-group-inline">
+                                <label for="nomeCompleto">Nome completo</label>
+                                <input type="text" id="nomeCompleto" placeholder="Digite o nome completo" required>
+                            </div>
+                            <div class="form-group-inline">
+                                <label for="emailCadastro">E-mail</label>
+                                <input type="email" id="emailCadastro" placeholder="nome@escola.com.br" required>
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group-inline">
+                                <label for="perfil">Perfil de acesso</label>
+                                <select id="perfil" required>
+                                    <option value="">Selecione o perfil</option>
+                                    <option value="aluno">Aluno</option>
+                                    <option value="professor">Professor</option>
+                                    <option value="coordenacao">Coordenação</option>
+                                    <option value="secretaria">Secretaria</option>
+                                    <option value="suporte">Suporte Técnico</option>
+                                </select>
+                            </div>
+                            <div class="form-group-inline">
+                                <label for="matricula">Matrícula / Registro</label>
+                                <input type="text" id="matricula" placeholder="Ex.: 20260045">
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group-inline">
+                                <label for="senhaCadastro">Senha</label>
+                                <input type="password" id="senhaCadastro" placeholder="Crie uma senha" required>
+                            </div>
+                            <div class="form-group-inline">
+                                <label for="confirmarSenha">Confirmar senha</label>
+                                <input type="password" id="confirmarSenha" placeholder="Repita a senha" required>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn-submit" id="btnCadastrar">Cadastrar usuário</button>
+                            <button type="button" class="btn-cancel" onclick="limparCampos()">Limpar campos</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('cadastroForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            cadastrarUsuario();
+        });
+    </script>
+</body>
+</html>

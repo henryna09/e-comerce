@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpDesk Escolar - Abertura de Chamado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <div class="logo-icon">H</div>
+                <div class="logo-text">
+                    <span>HelpDesk Escolar</span>
+                    <span>Painel do sistema</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+                    </svg>
+                    Painel de acompanhamento
+                </a>
+                <a href="abertura-chamado.html" class="active">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 13h6m-3-3v6m5 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                    </svg>
+                    Abrir chamado
+                </a>
+                <a href="cadatro-usuarios.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z" />
+                    </svg>
+                    Cadastro de usuários
+                </a>
+                <a href="index.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+                    </svg>
+                    Sair / Login
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="form-container">
+                <div class="form-card">
+                    <!-- Header -->
+                    <div class="form-header">
+                        <div class="form-icon">H</div>
+                        <div>
+                            <h1>Abertura de Chamado</h1>
+                            <p class="subtitle">RF03 - Registro de solicitação</p>
+                        </div>
+                    </div>
+
+                    <p class="form-description">
+                        Exemplo de formulário para o aluno ou responsável registrar uma solicitação no sistema HelpDesk Escolar.
+                    </p>
+
+                    <div class="form-tip">
+                        <p>Exemplo de uso: dificuldade de acesso à plataforma, solicitação administrativa, problema acadêmico ou suporte técnico.</p>
+                    </div>
+
+                    <!-- Formulário -->
+                    <form id="chamadoForm">
+                        <div class="form-grid">
+                            <div class="form-group-inline">
+                                <label for="nomeSolicitante">Nome do solicitante</label>
+                                <input type="text" id="nomeSolicitante" placeholder="Digite o nome do solicitante" required>
+                            </div>
+                            <div class="form-group-inline">
+                                <label for="categoria">Categoria</label>
+                                <select id="categoria" required>
+                                    <option value="">Selecione uma categoria</option>
+                                    <option value="acesso">Dificuldade de Acesso</option>
+                                    <option value="administrativo">Solicitação Administrativa</option>
+                                    <option value="academico">Problema Acadêmico</option>
+                                    <option value="suporte">Suporte Técnico</option>
+                                    <option value="outros">Outros</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group-inline">
+                                <label for="setor">Setor responsável</label>
+                                <select id="setor" required>
+                                    <option value="">Selecione o setor</option>
+                                    <option value="suporte">Suporte Técnico</option>
+                                    <option value="secretaria">Secretaria</option>
+                                    <option value="coordenacao">Coordenação</option>
+                                    <option value="direcao">Direção</option>
+                                </select>
+                            </div>
+                            <div class="form-group-inline">
+                                <label for="prioridade">Prioridade</label>
+                                <select id="prioridade" required>
+                                    <option value="baixa">Baixa</option>
+                                    <option value="media">Média</option>
+                                    <option value="alta">Alta</option>
+                                    <option value="urgente">Urgente</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-grid full">
+                            <div class="form-group-inline">
+                                <label for="titulo">Título da solicitação</label>
+                                <input type="text" id="titulo" placeholder="Ex.: Não consigo acessar a plataforma de atividades" required>
+                            </div>
+                        </div>
+
+                        <div class="form-grid full">
+                            <div class="form-group-inline">
+                                <label for="descricao">Descrição</label>
+                                <textarea id="descricao" rows="5" placeholder="Descreva o problema, informe quando ocorreu e o que precisa ser resolvido." required></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn-submit" id="btnRegistrar">Registrar chamado</button>
+                            <button type="button" class="btn-cancel" onclick="cancelarChamado()">Cancelar</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('chamadoForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            registrarChamado();
+        });
+    </script>
+</body>
+</html>
